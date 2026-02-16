@@ -1,0 +1,11 @@
+sort1 uses: Bubble sort
+
+How do you know?:  50000: O(n²) == 6,535s; ohmiga(n) == 0,353s
+
+sort2 uses: Merge sort
+
+How do you know?: fastest; O(log n) == 0,360s; ohmiga(log n) == 0,352s
+
+sort3 uses: Selection sort
+
+How do you know?: O(n²) == 2,86s; ohmiga(n²) == 2,77s

@@ -1,0 +1,93 @@
+    <!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+        <link href="styles.css" rel="stylesheet">
+        <title>Trivia!</title>
+        <script>
+            // TODO: Add code to check answers to questions
+            document.addEventListener('DOMContentLoaded', function(){
+                let button = document.querySelector("#r");
+                let buttonf = document.querySelector("#f");
+                let buttonq = document.querySelector("#q");
+                let buttonw = document.querySelector("#w");
+                let buttone = document.querySelector("#e");
+                let input = document.querySelector("#name")
+                let submit = document.querySelector("#Hn")
+                addEventListener('click', function(){
+                    if (event.target.id === 'r') {
+                    button.style.backgroundColor = '#adff89';
+                    document.querySelector("#feedback").innerHTML = 'Correct!';
+                    }
+                    else if (event.target.id === 'f'){
+                    buttonf.style.backgroundColor = '#ff89ad';
+                    document.querySelector("#feedback").innerHTML = "Incorrect";
+                    }
+                    else if (event.target.id === 'q'){
+                    buttonq.style.backgroundColor = '#ff89ad';
+                    document.querySelector("#feedback").innerHTML = "Incorrect";
+                    }
+                    else if (event.target.id === 'w'){
+                    buttonw.style.backgroundColor = '#ff89ad';
+                    document.querySelector("#feedback").innerHTML = "Incorrect";
+                    }
+                    else if (event.target.id === 'e'){
+                    buttone.style.backgroundColor = '#ff89ad';
+                    document.querySelector("#feedback").innerHTML = "Incorrect";
+                    }
+                })
+                document.querySelector('form').addEventListener('submit', function(){
+                    event.preventDefault()
+                    if (input.value === 'Hony') {
+                    input.style.backgroundColor = '#adff89';
+                    document.querySelector("#feedback1").innerHTML = 'Correct!';
+                    }
+                    else if (input.value != 'Hony'){
+                    input.style.backgroundColor = '#ff89ad';
+                    document.querySelector("#feedback1").innerHTML = "Incorrect";
+                    }
+
+                })
+            })
+        </script>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Trivia!</h1>
+        </div>
+
+        <div class="container">
+            <div class="section">
+                <h2>Part 1: Multiple Choice </h2>
+                <hr1>
+                <!-- TODO: Add multiple choice question here -->
+                <h3>Which planet is known as the Red Planet?</h3>
+                    <button id = "q">Erth</button>
+                    <button id = "w">Sun</button>
+                    <button id = "r">Mars</button>
+                    <button id = "e">Red Moon</button>
+                    <button id = "f">Venus</button>
+
+                    <p id= 'feedback'></p>
+            </div>
+            <div class="section">
+                <h2>Part 2: Free Response</h2>
+                <hr>
+                <!-- TODO: Add free response question here -->
+                 <h3>What is the only food that never goes bad?</h3>
+                 <form>
+                        <input autocomplete = 'off', id = 'name', placeholder ='Answer' type = 'text'>
+                        <!-- <input id='Hn' type = "submit", value ='Check Answer'> -->
+                        <button id='Hn' type = "submit">Check Answer</button>
+                        <p id = 'feedback1'></p>
+                 </form>
+            </div>
+        </div>
+    </body>
+    
+</html>
+
+
+
+
